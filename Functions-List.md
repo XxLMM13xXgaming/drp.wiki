@@ -6,4 +6,4 @@
 ***
 [Creating Job NPC's](https://github.com/XxLMM13xXgaming/drp/wiki/Creating-Job-NPC's)
 ***
-Using DRP's GUI
+[Using DRP's GUI](https://github.com/XxLMM13xXgaming/drp/wiki/Using-DRP's-GUI)
