@@ -10,22 +10,22 @@ First off you will need to set up a file in the autorun (server)
 
 you will need to use this format..
 
-`
-DRPJobsTable.NJ = {
 
-  ID = 0,
+`DRPJobsTable.NJ = {`
 
-  Name = "New Job",
+  `ID = 0,`
 
-  Model = "models/player/group01/female_01.mdl",
+  `Name = "New Job",`
 
-  Color = Color(0,0,0,255),
+  `Model = "models/player/group01/female_01.mdl",`
 
-  Weapons = {},
+  `Color = Color(0,0,0,255),`
 
-  hoursneed = 0,
+  `Weapons = {},`
 
-}
-`
+  `hoursneed = 0,`
+
+`}`
+
 
 You will need to change `.NJ` to a new table ID something that can be called to switch to.. `ID` will need to be changed to a non used number.. ask lmm or other dev for this info! `Name` will be the display name of the job. `Model` is the model. `Color` is the color. `Weapons` is the weapons besides the default DRP weapons. Last is `hoursneed` that is the number of hours needed to become job (when seeking from the job NPC!)
