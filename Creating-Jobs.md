@@ -12,12 +12,19 @@ you will need to use this format..
 
 `
 DRPJobsTable.NJ = {
+
   ID = 0,
+
   Name = "New Job",
+
   Model = "models/player/group01/female_01.mdl",
+
   Color = Color(0,0,0,255),
+
   Weapons = {},
+
   hoursneed = 0,
+
 }
 `
 
