@@ -2,7 +2,7 @@
 ***
 [Creating Commands](https://github.com/XxLMM13xXgaming/drp/wiki/Chat-commands)
 ***
-Creating Jobs
+[Creating Jobs](https://github.com/XxLMM13xXgaming/drp/wiki/Creating-Jobs)
 ***
 Creating Job NPC's
 ***
