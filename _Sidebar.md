@@ -1,1 +1,1 @@
-DRP WIKI!
+[Functions](https://github.com/XxLMM13xXgaming/drp/wiki/Functions-List)
