@@ -14,4 +14,4 @@ you will need to use this format..
 
 To change the command you will need to change .command to your command! (.help for example)
 
-Now this has some pretty cool features! You can call `{DRP_User}` to call the user that is saying the command and `{DRP_Text}` to call the full text!
+Now this has some pretty cool features for the function arg! You can call `{DRP_User}` to call the user that is saying the command and `{DRP_Text}` to call the full text! The next arg is just what the command will return... leave "" for nothing to return in chat! This supports nothing.
